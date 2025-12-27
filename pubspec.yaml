@@ -1,0 +1,48 @@
+name: winpermit
+description: A Windows permission manager application for managing DACL and SIDs.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  ffi: ^2.1.0
+  path_provider: ^2.1.1
+  flutter_riverpod: ^2.4.9
+  riverpod_annotation: ^2.3.3
+  freezed_annotation: ^2.4.1
+  json_annotation: ^4.8.1
+  uuid: ^4.2.1
+  path: ^1.8.3
+  intl: ^0.20.2
+  file_picker: ^6.1.1
+  window_manager: ^0.3.7
+  fluent_ui: ^4.8.6
+  system_theme: ^2.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  build_runner: ^2.4.6
+  freezed: ^2.4.5
+  json_serializable: ^6.7.1
+  riverpod_generator: ^2.3.9
+  ffigen: ^9.0.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/icons/
+
+ffigen:
+  name: WinPermitBindings
+  description: WinPermit native bindings
+  output: lib/core/ffi/winpermit_bindings.g.dart
+  headers:
+    entry-points:
+      - native/include/winpermit_core.h

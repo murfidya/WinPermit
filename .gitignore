@@ -1,0 +1,79 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VS Code
+.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Windows build artifacts
+windows/flutter/ephemeral/
+windows/flutter/generated_plugin_registrant.cc
+windows/flutter/generated_plugin_registrant.h
+windows/flutter/generated_plugins.cmake
+
+# Native build artifacts
+native/build/
+native/**/*.dll
+native/**/*.lib
+native/**/*.exp
+native/**/*.pdb
+native/**/*.obj
+native/**/*.ilk
+
+# Test coverage
+coverage/
+
+# Generated files
+*.freezed.dart
+*.g.dart
+
+# Claude Code
+.claude/
+
+# Build logs
+build_errors.log
+
+# Installer output
+installer/Output/
+*.exe
+!build/windows/x64/runner/Release/*.exe
+
+# Sensitive files
+*.env
+credentials.json
